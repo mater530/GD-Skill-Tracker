@@ -11,6 +11,7 @@
 	"name": "GD Skill Tracker",
 	"developer": "mater",
 	"description": "Per-level section stats, death analysis, attempt history and consistency tracking for every level.",
+	"repository": "https://github.com/mater530/GD-Skill-Tracker",
 	"settings": {
 		"track-practice": {
 			"type": "bool",
