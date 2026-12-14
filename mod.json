@@ -1,0 +1,30 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "mater.gd-skill-tracker",
+	"name": "GD Skill Tracker",
+	"developer": "mater",
+	"description": "Per-level section stats, death analysis, attempt history and consistency tracking for every level.",
+	"settings": {
+		"track-practice": {
+			"type": "bool",
+			"name": "Track Practice Mode",
+			"description": "Record attempts made in practice mode (the start of each attempt is taken from the checkpoint, so sections are still counted correctly).",
+			"default": true
+		},
+		"history-limit": {
+			"type": "int",
+			"name": "Attempt History Limit",
+			"description": "Maximum number of attempts stored per level. Section totals are never trimmed, only the attempt list.",
+			"default": 500,
+			"min": 50,
+			"max": 5000
+		}
+	}
+}
